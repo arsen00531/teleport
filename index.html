@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TELEPORT — Городской квантовый транзит</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700;800&family=Russo+One&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="desktop-stage">
+    <button id="moderatorResetBtn" class="mod-reset-btn" title="Сбросить сценарий на стартовый экран (клавиша R)">
+      ↺ Сбросить (R)
+    </button>
+
+    <div class="phone-shell" role="application" aria-label="TELEPORT мобильное приложение">
+      <div id="appRoot" class="phone-screen"></div>
+      <div id="toast" class="toast" aria-live="polite"></div>
+      <div id="transitOverlay" class="transit-overlay" aria-hidden="true">
+        <div class="transit-pulse"></div>
+        <div class="transit-label">КВАНТОВЫЙ ПЕРЕНОС</div>
+        <div class="transit-route">ТВЕРСКАЯ Т1 → СКОЛКОВО Т4</div>
+        <div class="transit-bar"><div class="transit-bar-fill"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
